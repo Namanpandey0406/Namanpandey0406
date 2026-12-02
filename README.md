@@ -86,3 +86,6 @@
 </p>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00f5ff,50:203a43,100:0f2027&height=100&section=footer)
+<p align="center">
+  <img src="assets/np-logo.svg" width="100" alt="NP Logo"/>
+</p>
